@@ -1,0 +1,9 @@
+.devpilot/
+__pycache__/
+*.pyc
+*.exe
+*.spec
+.venv/
+.env
+build/
+dist/

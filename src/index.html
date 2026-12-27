@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="key" content="__AUTH__">
+<title>DevPilot · Proyek lokal</title>
+<link rel="icon" href="/icon.svg"><link rel="stylesheet" href="/style.css"><script defer src="/main.js"></script>
+</head>
+<body>
+<aside id="side">
+<div class="brand"><img src="/icon.svg" alt="">DevPilot</div>
+<nav><div class="eyebrow">Ruang kerja</div>
+<button data-page="projects" class="nav active"><i data-ic="grid"></i>Proyek<span id="count"></span></button>
+<button data-page="ports" class="nav"><i data-ic="plug"></i>Port lokal</button>
+<button data-page="logs" class="nav"><i data-ic="terminal"></i>Log aktivitas</button></nav>
+<section class="pins"><div class="eyebrow">Disematkan</div><div id="pinned"></div></section>
+<div class="system"><div class="eyebrow">Performa sistem</div><div id="stats">Membaca metrik…</div></div>
+<button class="nav quit" data-act="quit"><i data-ic="power"></i>Keluar DevPilot</button>
+</aside>
+<div id="shell">
+<header><div class="line"><button class="icon" id="menu" data-act="menu" title="Menu"><i data-ic="menu"></i></button><span class="line"><i data-ic="computer"></i>Komputer ini</span><span class="separator">/</span><strong id="crumb">Proyek</strong></div>
+<div class="line"><span id="online" role="status">Menghubungkan</span><button class="icon" data-act="theme" title="Ganti tema"><i data-ic="sun"></i></button><button class="icon" data-act="help" title="Panduan"><i data-ic="help"></i></button></div></header>
+<main>
+<div class="pagehead"><div><h1 id="heading">Proyek lokal</h1><p id="desc">Hubungkan folder proyek untuk memulai.</p></div><button class="accent" data-act="add"><i data-ic="plus"></i>Tambah proyek</button></div>
+<div id="offline" hidden></div>
+<section id="projectpage">
+<div class="toolbar"><div class="seg" id="filters"></div><label class="search"><i data-ic="search"></i><input id="search" type="search" placeholder="Cari proyek…" aria-label="Cari proyek"><kbd>/</kbd></label></div>
+<div class="card" id="list"></div>
+<div id="detail"></div>
+</section>
+<section id="other" hidden></section>
+</main></div>
+<dialog id="modal"></dialog>
+<div id="snack" role="status" hidden></div>
+</body></html>
